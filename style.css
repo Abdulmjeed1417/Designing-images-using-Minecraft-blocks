@@ -89,3 +89,32 @@ button:hover {
     height: 100%;
     display: block;
 }
+
+.block-panel-title {
+    margin-top: 24px;
+}
+
+#blockPanel {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.block-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+}
+
+.block-item:hover {
+    background: #2a2a2a;
+}
+
+.block-item img {
+    width: 24px;
+    height: 24px;
+}
